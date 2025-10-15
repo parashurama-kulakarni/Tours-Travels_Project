@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A R Tours and Travels, Hampi</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #fff;
+        color: #111;
+      }
+      .hero-bg {
+        background: url("stonecharte.jpeg") center/cover no-repeat;
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <!-- Header -->
+    <header
+      class="fixed top-0 left-0 w-full bg-white bg-opacity-90 shadow z-50"
+    >
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold text-blue-600">
+          A R Tours and Travels, Hampi
+        </h1>
+        <div class="text-sm text-gray-700">
+          📞
+          <a href="tel:+916362459610" class="font-semibold hover:text-blue-600"
+            >+91 6362459610</a
+          >
+          | ✉️ hello@artours.example
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="hero-bg h-screen flex items-center justify-center text-center text-white relative"
+      data-aos="fade-in"
+    >
+      <div class="bg-black bg-opacity-40 absolute inset-0"></div>
+      <div class="relative z-10 max-w-2xl px-4">
+        <h2 class="text-5xl font-extrabold mb-4">
+          Explore the Timeless Beauty of Hampi
+        </h2>
+        <p class="text-lg mb-6">
+          Travel through history with our curated tours and comfortable
+          vehicles.
+        </p>
+        <a
+          href="#vehicles"
+          class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-medium"
+          >Discover More</a
+        >
+      </div>
+    </section>
+
+    <!-- Vehicles Section -->
+    <section id="vehicles" class="py-20 bg-gray-50" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center text-blue-700 mb-10">
+          Our Vehicles
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <img
+              src="DesireFront.webp"
+              class="w-full h-56 object-cover"
+              alt="Sedan"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Sedan</h3>
+              <p class="text-gray-600">
+                Perfect for couples and small families. Comfortable and stylish.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <img src="innova.jpg" class="w-full h-56 object-cover" alt="SUV" />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">SUV</h3>
+              <p class="text-gray-600">
+                Spacious and reliable for group and family tours around Hampi.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <img
+              src="autotoffe.jpg"
+              class="w-full h-56 object-cover"
+              alt="Auto Rickshaw"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Auto Rickshaw</h3>
+              <p class="text-gray-600">
+                Experience the local charm of Hampi in a classic auto ride.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Places Section -->
+    <section id="places" class="py-20" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center text-blue-700 mb-10">
+          Destinations We Cover
+        </h2>
+        <!-- TODO: Make this section is horizontal scrolls  -->
+        <!-- TODO: Make this section is horizontal scrolls  -->
+        <div class="overflow-x-auto pb-4">
+          <div class="flex space-x-12 min-w-[900px]">
+            <!-- Hampi Block -->
+            <div class="min-w-[400px]">
+              <div class="font-bold text-xl mb-4">Hampi</div>
+              <div class="grid grid-cols-1 gap-8">
+                <img
+                  src="charateWithNote.jpg"
+                  alt="Hampi Stone Chariot"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-right"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="hampiTempleFront.jpg"
+                  alt="Hampi Temple Front"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="lotusmal.jpg"
+                  alt="Lotus Mall"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="ugranarasimha.jpg"
+                  alt="Ugra Narasimha"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+              </div>
+            </div>
+            <!-- Badami & Aihole Block -->
+            <div class="min-w-[400px]">
+              <div class="font-bold text-xl mb-4">Badami & Aihole</div>
+              <div class="grid grid-cols-1 gap-8">
+                <img
+                  src="badamcavesFull.jpg"
+                  alt="Badami Caves"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-right"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="Aihole.jpg"
+                  alt="Aihole"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="badamicavaslong.jpg"
+                  alt="Badami Caves Long"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="BadamiTop.jpg"
+                  alt="Badami Top"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="PattadakalluNear.jpg"
+                  alt="Badami Top"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+                <img
+                  src="Patadakallu.jpg"
+                  alt="Badami Top"
+                  class="rounded-lg shadow-lg"
+                  data-aos="fade-left"
+                  height="500px"
+                  width="500px"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-gray-50" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center text-blue-700 mb-10">
+          What Our Customers Say
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “Amazing experience! Our driver was so kind and knowledgeable
+              about Hampi.”
+            </p>
+            <h4 class="font-semibold">— Priya K, Bengaluru</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “Superb service, neat car and perfect timing. Will book again!”
+            </p>
+            <h4 class="font-semibold">— Ramesh G, Hubli</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “Felt like a royal trip through history. Thank you A R Tours!”
+            </p>
+            <h4 class="font-semibold">— Anita & Suresh, Mysuru</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 text-center" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Contact Us</h2>
+      <p class="text-gray-700 mb-4">
+        📍 Hampi Road, Near Bus Stand, Hampi, Karnataka
+      </p>
+      <p class="text-gray-700">
+        📞
+        <a href="tel:+919876543210" class="text-blue-600 font-semibold"
+          >+91 6362459610</a
+        >
+        | ✉️ hello@artours.example
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-700 text-white py-6 text-center">
+      <p>© 2025 A R Tours and Travels, Hampi. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+    </script>
+  </body>
+</html>
